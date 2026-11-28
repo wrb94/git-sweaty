@@ -21396,5 +21396,31 @@
     "start_date_local": "2026-11-27T10:29:09Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 49806.5,
+    "elevation_gain": 1459.2,
+    "id": "21154386936",
+    "moving_time": 10485.0,
+    "name": "La Gomera x Boneshakers",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-11-28T10:16:53Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 15813.8,
+    "elevation_gain": 273.3,
+    "id": "21157407703",
+    "moving_time": 2718.0,
+    "name": "Z \u26f4\ufe0f do \ud83d\udecc",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-11-28T17:54:29Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]

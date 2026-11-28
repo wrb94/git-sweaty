@@ -14813,6 +14813,24 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21144624168",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 10,
+      "name": "La Gomera x Boneshakers",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21154386936",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 17,
+      "name": "Z \u26f4\ufe0f do \ud83d\udecc",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21157407703",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -27713,6 +27731,16 @@
           "distance": 82183.8,
           "elevation_gain": 2487.3,
           "moving_time": 17535.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21154386936",
+            "21157407703"
+          ],
+          "count": 2,
+          "distance": 65620.3,
+          "elevation_gain": 1732.5,
+          "moving_time": 13203.0
         }
       },
       "Run": {
@@ -28739,7 +28767,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:18:12.846138+00:00",
+  "generated_at": "2026-11-28T22:03:54.061608+00:00",
   "other_bucket": "OtherSports",
   "repo": "wrb94/git-sweaty",
   "source": "strava-gateway",
