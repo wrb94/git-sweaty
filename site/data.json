@@ -14831,6 +14831,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21157407703",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 11,
+      "name": "Anaga",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21168392790",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -27741,6 +27750,15 @@
           "distance": 65620.3,
           "elevation_gain": 1732.5,
           "moving_time": 13203.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21168392790"
+          ],
+          "count": 1,
+          "distance": 55043.7,
+          "elevation_gain": 1402.6,
+          "moving_time": 11769.0
         }
       },
       "Run": {
@@ -28767,7 +28785,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T22:03:54.061608+00:00",
+  "generated_at": "2026-11-29T22:04:29.897763+00:00",
   "other_bucket": "OtherSports",
   "repo": "wrb94/git-sweaty",
   "source": "strava-gateway",
