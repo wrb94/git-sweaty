@@ -21435,5 +21435,31 @@
     "start_date_local": "2026-11-29T11:12:20Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21218898550",
+    "moving_time": 3295.0,
+    "name": "Evening Workout",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-03T19:24:00Z",
+    "type": "Workout",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 2000.0,
+    "elevation_gain": 0.0,
+    "id": "21229980642",
+    "moving_time": 2227.0,
+    "name": "Evening Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-04T20:27:44Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]

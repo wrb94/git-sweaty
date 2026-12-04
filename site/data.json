@@ -14840,6 +14840,24 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21168392790",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 19,
+      "name": "Evening Workout",
+      "subtype": "Workout",
+      "type": "Workout",
+      "url": "https://www.strava.com/activities/21218898550",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 20,
+      "name": "Evening Swim",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://www.strava.com/activities/21229980642",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28178,6 +28196,15 @@
           "distance": 1500.0,
           "elevation_gain": 0.0,
           "moving_time": 1619.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21229980642"
+          ],
+          "count": 1,
+          "distance": 2000.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2227.0
         }
       },
       "VirtualRide": {
@@ -28781,11 +28808,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2852.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21218898550"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3295.0
         }
       }
     }
   },
-  "generated_at": "2026-12-03T17:06:45.372381+00:00",
+  "generated_at": "2026-12-04T22:24:27.259059+00:00",
   "other_bucket": "OtherSports",
   "repo": "wrb94/git-sweaty",
   "source": "strava-gateway",
