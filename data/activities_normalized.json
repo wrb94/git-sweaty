@@ -21474,5 +21474,18 @@
     "start_date_local": "2026-12-06T17:36:01Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 35464.6,
+    "elevation_gain": 548.0,
+    "id": "21311799089",
+    "moving_time": 5412.0,
+    "name": "Zwift - Aerobic Builds",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-11T19:14:23Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
