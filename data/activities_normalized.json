@@ -21500,5 +21500,31 @@
     "start_date_local": "2026-12-12T12:58:52Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 25379.2,
+    "elevation_gain": 18.0,
+    "id": "21331180501",
+    "moving_time": 2483.0,
+    "name": "Zwift - 4 x 4 Min Lightning Laps in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T12:55:58Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 29816.7,
+    "elevation_gain": 203.0,
+    "id": "21331949331",
+    "moving_time": 3338.0,
+    "name": "Zwift - Watts the Limit in New York",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T13:43:11Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

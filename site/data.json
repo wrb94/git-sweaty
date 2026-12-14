@@ -14885,6 +14885,24 @@
       "type": "Swim",
       "url": "https://www.strava.com/activities/21320344544",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 12,
+      "name": "Zwift - 4 x 4 Min Lightning Laps in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21331180501",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 13,
+      "name": "Zwift - Watts the Limit in New York",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21331949331",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28662,6 +28680,16 @@
           "distance": 35464.6,
           "elevation_gain": 548.0,
           "moving_time": 5412.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21331180501",
+            "21331949331"
+          ],
+          "count": 2,
+          "distance": 55195.9,
+          "elevation_gain": 221.0,
+          "moving_time": 5821.0
         }
       },
       "Workout": {
@@ -28875,7 +28903,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:53:01.897489+00:00",
+  "generated_at": "2026-12-14T05:30:28.848328+00:00",
   "other_bucket": "OtherSports",
   "repo": "wrb94/git-sweaty",
   "source": "strava-gateway",
