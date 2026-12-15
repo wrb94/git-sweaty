@@ -21526,5 +21526,31 @@
     "start_date_local": "2026-12-13T13:43:11Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 16038.0,
+    "elevation_gain": 348.0,
+    "id": "21345455880",
+    "moving_time": 2380.0,
+    "name": "Zwift - Hilltop Hustle in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-14T19:20:54Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 11083.3,
+    "elevation_gain": 86.0,
+    "id": "21345732953",
+    "moving_time": 1244.0,
+    "name": "Zwift - Innsbruckring in Innsbruck",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-14T20:03:09Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
