@@ -21552,5 +21552,31 @@
     "start_date_local": "2026-12-14T20:03:09Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 20023.7,
+    "elevation_gain": 32.0,
+    "id": "21369359882",
+    "moving_time": 2008.0,
+    "name": "Zwift - FTP Ramp Test",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-16T19:13:48Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 24480.5,
+    "elevation_gain": 217.0,
+    "id": "21369932261",
+    "moving_time": 2903.0,
+    "name": "Zwift - Sacr\u00e9 Trois! in Paris",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-16T19:49:59Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

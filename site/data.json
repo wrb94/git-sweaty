@@ -14921,6 +14921,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21345732953",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 19,
+      "name": "Zwift - FTP Ramp Test",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21369359882",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 19,
+      "name": "Zwift - Sacr\u00e9 Trois! in Paris",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21369932261",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28718,6 +28736,16 @@
           "distance": 27121.3,
           "elevation_gain": 434.0,
           "moving_time": 3624.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21369359882",
+            "21369932261"
+          ],
+          "count": 2,
+          "distance": 44504.2,
+          "elevation_gain": 249.0,
+          "moving_time": 4911.0
         }
       },
       "Workout": {
@@ -28931,7 +28959,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T07:19:26.293494+00:00",
+  "generated_at": "2026-12-16T22:32:39.967265+00:00",
   "other_bucket": "OtherSports",
   "repo": "wrb94/git-sweaty",
   "source": "strava-gateway",
