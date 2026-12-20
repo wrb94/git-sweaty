@@ -21604,5 +21604,31 @@
     "start_date_local": "2026-12-18T19:23:12Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 31518.4,
+    "elevation_gain": 1061.0,
+    "id": "21409320874",
+    "moving_time": 5609.0,
+    "name": "Zwift - Road to Sky in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T11:55:26Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 9456.5,
+    "elevation_gain": 108.0,
+    "id": "21409604803",
+    "moving_time": 1172.0,
+    "name": "Zwift - Hilly Route in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T13:33:02Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

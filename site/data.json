@@ -14957,6 +14957,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21391337559",
       "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 11,
+      "name": "Zwift - Road to Sky in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21409320874",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 13,
+      "name": "Zwift - Hilly Route in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21409604803",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28773,6 +28791,16 @@
           "distance": 42405.9,
           "elevation_gain": 621.0,
           "moving_time": 5137.0
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "21409320874",
+            "21409604803"
+          ],
+          "count": 2,
+          "distance": 40974.9,
+          "elevation_gain": 1169.0,
+          "moving_time": 6781.0
         }
       },
       "Workout": {
@@ -28995,7 +29023,7 @@
       }
     }
   },
-  "generated_at": "2026-12-19T19:01:30.391244+00:00",
+  "generated_at": "2026-12-20T19:09:23.527892+00:00",
   "other_bucket": "OtherSports",
   "repo": "wrb94/git-sweaty",
   "source": "strava-gateway",
