@@ -21630,5 +21630,31 @@
     "start_date_local": "2026-12-20T13:33:02Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 41053.8,
+    "elevation_gain": 405.0,
+    "id": "21423519723",
+    "moving_time": 4824.0,
+    "name": "Zwift - 2x20 FTP Intervals",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-21T18:50:50Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 10508.5,
+    "elevation_gain": 141.0,
+    "id": "21423767109",
+    "moving_time": 1274.0,
+    "name": "Zwift - Park Perimeter Loop in New York",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-21T20:14:50Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
