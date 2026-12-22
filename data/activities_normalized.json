@@ -21656,5 +21656,31 @@
     "start_date_local": "2026-12-21T20:14:50Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 10294.0,
+    "elevation_gain": 61.0,
+    "id": "21434428100",
+    "moving_time": 1209.0,
+    "name": "Zwift - Lutece Express in Paris",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-22T18:22:29Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 37077.1,
+    "elevation_gain": 18.0,
+    "id": "21435188168",
+    "moving_time": 3971.0,
+    "name": "Zwift - Group Ride: ZTPL Cycling Club &  Training Ride (E)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-22T18:45:00Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

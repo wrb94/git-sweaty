@@ -14993,6 +14993,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21423767109",
       "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 18,
+      "name": "Zwift - Lutece Express in Paris",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21434428100",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 18,
+      "name": "Zwift - Group Ride: ZTPL Cycling Club &  Training Ride (E)",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21435188168",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28829,6 +28847,16 @@
           "distance": 51562.3,
           "elevation_gain": 546.0,
           "moving_time": 6098.0
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "21434428100",
+            "21435188168"
+          ],
+          "count": 2,
+          "distance": 47371.1,
+          "elevation_gain": 79.0,
+          "moving_time": 5180.0
         }
       },
       "Workout": {
@@ -29051,7 +29079,7 @@
       }
     }
   },
-  "generated_at": "2026-12-21T22:26:48.530148+00:00",
+  "generated_at": "2026-12-22T20:44:33.519715+00:00",
   "other_bucket": "OtherSports",
   "repo": "wrb94/git-sweaty",
   "source": "strava-gateway",
