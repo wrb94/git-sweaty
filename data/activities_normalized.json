@@ -21721,5 +21721,31 @@
     "start_date_local": "2026-12-26T11:12:54Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 60411.9,
+    "elevation_gain": 286.0,
+    "id": "21484627947",
+    "moving_time": 6195.0,
+    "name": "Zwift - Pacer Group Ride with Maria",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-27T11:41:39Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 50134.1,
+    "elevation_gain": 258.0,
+    "id": "21485912126",
+    "moving_time": 5245.0,
+    "name": "Zwift - Pacer Group Ride with Maria",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-27T13:34:56Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
