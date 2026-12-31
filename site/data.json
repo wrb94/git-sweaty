@@ -15092,6 +15092,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21526025841",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 13,
+      "name": "Zwift - Flat Out Fast in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21534404534",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28994,6 +29003,15 @@
           "distance": 57150.5,
           "elevation_gain": 351.0,
           "moving_time": 5807.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21534404534"
+          ],
+          "count": 1,
+          "distance": 35157.1,
+          "elevation_gain": 67.0,
+          "moving_time": 3659.0
         }
       },
       "Workout": {
@@ -29225,7 +29243,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T00:02:34.656009+00:00",
+  "generated_at": "2026-12-31T21:16:00.543104+00:00",
   "other_bucket": "OtherSports",
   "repo": "wrb94/git-sweaty",
   "source": "strava-gateway",
