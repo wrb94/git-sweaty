@@ -15083,6 +15083,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21513888800",
       "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 18,
+      "name": "Zwift - Pacer Group Ride with Maria",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21526025841",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28976,6 +28985,15 @@
           "distance": 73311.7,
           "elevation_gain": 298.0,
           "moving_time": 7449.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21526025841"
+          ],
+          "count": 1,
+          "distance": 57150.5,
+          "elevation_gain": 351.0,
+          "moving_time": 5807.0
         }
       },
       "Workout": {
@@ -29207,7 +29225,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T21:46:19.616230+00:00",
+  "generated_at": "2026-12-31T00:02:34.656009+00:00",
   "other_bucket": "OtherSports",
   "repo": "wrb94/git-sweaty",
   "source": "strava-gateway",
